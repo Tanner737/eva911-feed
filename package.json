@@ -1,0 +1,14 @@
+{
+  "name": "eva911-feed",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server_waze_feed.js",
+  "scripts": {
+    "start": "node server_waze_feed.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^5.0.0",
+    "helmet": "^7.0.0"
+  }
+}
